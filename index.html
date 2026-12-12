@@ -1,0 +1,50 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>هارِن • مانغا عربية</title>
+<style>
+@font-face{font-family:n;src:url(book.ttf)}*{box-sizing:border-box}body{margin:0;background:#101820;color:#faf1df;font:20px/1.6 n,serif}a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none;background:none;border:0;padding:5px}nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:auto;width:min(94%,1100px);padding:9px 0}nav{border-bottom:1px solid #e0b47144}nav a:first-child{font-size:30px}small,nav a:first-child,a:hover,button:hover{color:#f5c281}.home{display:flex;align-items:center;gap:8%;max-width:1040px;padding:35px;margin:auto}.home img{width:46%;box-shadow:0 20px 50px #0008;border:1px solid #f1cf87}.home section{flex:1}h1,h2,p{margin:0 0 14px;font-weight:400}h1{font-size:100px;line-height:1.4}p{color:#e2dccc}.cta{display:inline-block;background:#f5c281;color:#142230!important;border-radius:5px;padding:8px 25px;margin:8px 0}.bar{width:min(96%,720px);flex-wrap:wrap;font-size:18px}.sheet{position:relative;container-type:inline-size;margin:auto;width:min(100%,720px);aspect-ratio:2/3;background:#192834}.sheet img{display:block;width:100%;height:100%}.bubble{position:absolute;color:#171615;background:#fffdf3;border:0.25cqw solid #1c1512;border-radius:50%;font:bold 3.7cqw/1.26 n;text-align:center;padding:1.5cqw 3cqw;box-shadow:0 2px 5px #0006;white-space:nowrap}.note{border-radius:0;background:#fff1cf;font-weight:400;padding:1cqw 2cqw}.bubble:not(.note):after{content:'';position:absolute;width:3cqw;height:3cqw;background:#fffdf3;top:46%;left:-2cqw;clip-path:polygon(100% 0,0 90%,100% 80%)}.right:after{transform:scaleX(-1);left:auto!important;right:-2cqw}.words{max-width:720px;padding:12px;margin:auto;font-size:24px}.words p{padding:6px 0;margin:0}.gallery{width:min(94%,1060px);margin:28px auto}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:25px}.portrait{background-size:400% 100%;aspect-ratio:3/8;border:1px solid #d6ac74}.person{text-align:center}.person small{display:block;font-size:16px}summary{cursor:pointer;color:#f5c281}.strip{margin:16px auto;text-align:center}#print{display:none}.heroTitle{position:absolute;top:3%;right:4%;font-size:16cqw;color:#fff2c9;text-shadow:0 2px 9px #000,0 0 20px #231102}
+@media(max-width:700px){.home{display:block;text-align:center;padding:16px}.home img{width:min(80%,310px)}h1{font-size:55px}.grid{grid-template-columns:repeat(2,1fr)}nav{font-size:17px}.bar{gap:3px;font-size:16px}}
+@page{size:160mm 240mm;margin:0}@media print{body{print-color-adjust:exact;-webkit-print-color-adjust:exact}nav,main{display:none}#print{display:block}.sheet,.plate{width:160mm;height:240mm;break-before:page;overflow:hidden}.sheet:first-child{break-before:auto}.plate{padding:6mm;display:grid;grid-template-columns:1fr 1fr;gap:3mm}.plate .portrait{height:94mm;width:100%;background-size:400% auto;background-position-y:0%!important}.plate .person{font-size:17px}}
+</style>
+<nav><a href="#home">هارِن</a><a href="#1">الفصل الأول</a><a href="#cast">الشخصيات</a></nav><main></main><div id="print"></div>
+<script>
+const main=document.querySelector('main'),ar=n=>n.toLocaleString('ar-EG');
+const pages=[
+['برامور يحمل هارِن أمام بيت مضاء، وإلى جواره ألدوران.',[
+[3,3,'كان عمر هارِن يومها<br>شهرًا واحدًا.','note',''],
+[4,47,'أمهلني قليلًا،<br>يا ألدوران.','right','برامور'],
+[67,87,'إنّه يمسك<br>بإصبعي.','','برامور']]],
+['ينتقل هارِن بين الذراعين ويترك إصبع برامور.',[
+[41,2,'سأنتظر<br>يا برامور.','right','ألدوران'],
+[3,45,'انتبه لرأسه…','right','برامور'],
+[72,56,'أسندتُه.','','ألدوران'],
+[4,87,'ها قد تركني.','right','برامور']]],
+['يطير ألدوران على مكنسة إلى المدخنة وينزل الطفل في فتحتها.',[
+[2,2,'ارتفع ألدوران بالمكنسة<br>فوق أسطح البيوت.','note',''],
+[65,36,'حتى الريح<br>لم توقظك!','','ألدوران'],
+[68,86,'نم يا هارِن.','','ألدوران']]],
+['في الموقد البارد تعثر الأسرة على الطفل. تمد إيلارا إصبعها إليه.',[
+[3,3,'أسمعتِ ذلك؟','right','الأب'],
+[2,21,'من الموقد…','right','الأم'],
+[71,35,'يا إلهي!<br>طفل!','','الأم'],
+[2,54,'قرّب المصباح.<br>أريد أن أرى وجهه.','right','الأم'],
+[2,68,'أهو نائم؟','right','الأب'],
+[74,87,'يدي!','','إيلارا'],
+[3,90,'دعيه يمسك بها<br>يا إيلارا.','right','الأم']]]];
+const names=[['هارِن|١٠ سنوات','إيلارا|١٢ سنة','برامور|الساحر العملاق','ألدوران|مدير الأكاديمية'],['كايل|١٠ سنوات','ميريل|١٠ سنوات','سيرينا|١٢ سنة','لوسيانا|١٢ سنة'],['داريوس|تعويذات الهجوم','إيفاندور|المكنسة السحرية','ميريديث|الأعشاب والبوشنات','ثيودريك|تعويذات الدفاع'],['الأب|نَوير','الأم|رِفانا','الابن|تِيلَن','معلمة الدرج|أُرْسِلاي']];
+function portraits(i){return names[i].map((s,j)=>'<div class="person"><div class="portrait" style="background-image:url(cast'+[3,0,1,2][i]+'.webp);background-position:'+j*100/3+'% center"></div>'+s.split('|')[0]+'<small>'+s.split('|')[1]+(i>1?' • مقترح':'')+'</small></div>').join('')}
+function sheet(i){return '<div class="sheet"><img src="pg'+i+'.webp" alt="'+pages[i][0]+'">'+pages[i][1].map(([x,y,t,c,s])=>'<span class="bubble '+c+'" style="left:'+x+'%;top:'+y+'%" aria-label="'+s+'">'+t+'</span>').join('')+'</div>'}
+function transcript(i){return '<details class="words"><summary>الحوار بخط كبير</summary><p>'+pages[i][0]+'</p>'+pages[i][1].map(([x,y,t,c,s])=>'<p><small>'+s+'</small> '+t.replace('<br>',' ')+'</p>').join('')+'</details>'}
+let last=1;try{last=Number(localStorage.harenManga)||1}catch{}
+function render(){let h=location.hash.slice(1),n=Number(h);
+if(n>=1&&n<=4&&Number.isInteger(n)){last=n;try{localStorage.harenManga=n}catch{}
+main.innerHTML='<div class="bar"><a href="#'+(n===1?'home':n-1)+'">→ '+(n===1?'الغلاف':'السابقة')+'</a><small>الطفل　'+ar(n)+' / ٤</small><a href="#'+(n===4?'cast':n+1)+'">'+(n===4?'الشخصيات':'التالية')+' ←</a></div>'+sheet(n-1)+transcript(n-1)+'<div class="bar"><a href="#scroll">قراءة متصلة</a>'+(n<4?'<a class="cta" href="#'+(n+1)+'">الصفحة التالية ←</a>':'<small>يتواصل الفصل الأول…</small>')+'</div>'}
+else if(h==='scroll')main.innerHTML=pages.map((p,i)=>'<div class="strip"><a href="#'+(i+1)+'">الفصل الأول　✦　'+ar(i+1)+'</a></div>'+sheet(i)+transcript(i)).join('')+'<div class="strip">يتواصل الفصل الأول…　<a href="#home">الغلاف</a></div>';
+else if(h==='cast')main.innerHTML='<div class="gallery"><h2>وجوه عالم هارِن</h2><p>تصوّرات بصرية للشخصيات في سنّ دخول الأكاديمية. يشمل المعرض شخصيات تظهر لاحقًا. الأسماء والملامح المقترحة تنتظر الاعتماد.</p>'+names.map((g,i)=>'<h2>'+['هارِن ورفاق الرحلة','أصدقاء القطار','المعلمون الأربعة','الأسرة ومعلمة الدرج'][i]+'</h2><div class="grid">'+portraits(i)+'</div>').join('')+'</div>';
+else main.innerHTML='<div class="home"><img src="rcover.webp" alt="هارِن وإيلارا والقلعة فوق الجبل"><section><small>مانغا عربية ملوّنة　✦　الفصل الأول</small><h1>هارِن</h1><h2>الطفل</h2><p>كان في وسع برامور أن يحمل الصغير بكفّ واحدة. لكنّ إصبعًا واحدًا من تلك الكفّ كان كافيًا ليؤخّر رحيله.</p><a class="cta" href="#'+last+'">'+(last>1?'تابع من صفحة '+ar(last):'ابدأ القراءة')+' ←</a>　<a href="#scroll">قراءة متصلة</a><p><small>المشهد الأول　•　٤ صفحات　•　١٢ لوحة</small></p></section></div>';
+window.scrollTo(0,0)}
+window.onhashchange=render;render()
+function move(d){let n=Number(location.hash.slice(1))+d;if(n>0&&n<=4)location.hash=n}
+onkeydown=e=>{if(e.key==='ArrowLeft')move(1);if(e.key==='ArrowRight')move(-1)}
+let start;ontouchstart=e=>start=e.touches[0];ontouchend=e=>{if(!start||visualViewport.scale>1)return;let t=e.changedTouches[0],x=t.clientX-start.clientX;if(Math.abs(x)>80&&Math.abs(x)>2*Math.abs(t.clientY-start.clientY))move(x>0?1:-1)}
+function printBook(){document.getElementById('print').innerHTML='<div class="sheet"><img src="rcover.webp"><div class="heroTitle">هارِن</div></div>'+pages.map((p,i)=>sheet(i)).join('')+names.map((g,i)=>'<div class="plate">'+portraits(i)+'</div>').join('')}
+window.onbeforeprint=printBook
+</script></html>
